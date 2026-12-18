@@ -12,5 +12,6 @@ line, to the matching file in `/output`.
 Method: trial division by small primes, a deterministic Miller-Rabin
 test valid below 2^64, and Pollard-Brent factorisation with fallback
 constants for the hard semiprime cases, then the multiplicative
-divisor-sum formula over the prime factorisation. Exact integer
-arithmetic throughout, so sums past 2^64 stay correct.
+divisor-sum formula over the prime factorisation, with a per-run
+cache for repeated inputs. Exact integer arithmetic throughout,
+so sums past 2^64 stay correct.
